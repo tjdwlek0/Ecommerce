@@ -13,6 +13,7 @@ django-allauth = {extras = ["socialaccount"], version = "^65.11.1"}
 black = "^25.1.0"
 django-extensions = "^4.1"
 ipython = "^9.5.0"
+pillow = "^11.3.0"
 
 
 [build-system]

@@ -1,0 +1,10 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Products LIST</h1>
+    {% for product in products %}
+        <img src="{{ product.image.url }}" alt="{{ product.name }}" style="width: 300px; height: 450px;">
+    {% endfor %}
+{% endblock %}

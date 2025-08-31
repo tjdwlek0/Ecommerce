@@ -13,7 +13,7 @@
         <nav style="display: flex; justify-content: flex-end; padding: 10px;">
             <ul style="display: flex; list-style: none; gap: 20px; margin: 0;">
                 <li><a href="#" style="text-decoration: none; color: #333;">About</a></li>
-                <li><a href="#" style="text-decoration: none; color: #333;">Shop</a></li>
+                <li><a href="{% url 'products:product_list' %}" style="text-decoration: none; color: #333;">Shop</a></li>
                 <li><a href="#" style="text-decoration: none; color: #333;">Search</a></li>
                 <li><a href="#" style="text-decoration: none; color: #333;">Login</a></li>
                 <li><a href="#" style="text-decoration: none; color: #333;">Cart</a></li>
@@ -22,6 +22,11 @@
     </header>
 
     <main>
+        <div style="text-align: center;">
+            <a href="/" style="text-decoration: none; color: #333;">
+                <h1>UNIQUE FLOW</h1>
+            </a>
+        </div>
         {% block content %}
         <!-- Content from child templates will be inserted here -->
         {% endblock %}
