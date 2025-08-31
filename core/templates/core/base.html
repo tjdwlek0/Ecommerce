@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Django E-commerce{% endblock %}</title>
+    <!-- CSS and JavaScript files can be included here -->
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <header>
+        <!-- Header content goes here -->
+        <nav style="display: flex; justify-content: flex-end; padding: 10px;">
+            <ul style="display: flex; list-style: none; gap: 20px; margin: 0;">
+                <li><a href="#" style="text-decoration: none; color: #333;">About</a></li>
+                <li><a href="#" style="text-decoration: none; color: #333;">Shop</a></li>
+                <li><a href="#" style="text-decoration: none; color: #333;">Search</a></li>
+                <li><a href="#" style="text-decoration: none; color: #333;">Login</a></li>
+                <li><a href="#" style="text-decoration: none; color: #333;">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        <!-- Content from child templates will be inserted here -->
+        {% endblock %}
+    </main>
+
+    <footer>
+        <!-- Footer content goes here -->
+        <p>&copy; {% now "Y" %} Django E-commerce. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional JavaScript can be included here -->
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
