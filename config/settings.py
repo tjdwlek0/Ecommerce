@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     "core",
     "accounts",
     "products",
+    "categories",
 ]
 
 MIDDLEWARE = [

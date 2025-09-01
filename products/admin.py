@@ -6,9 +6,9 @@ from products.models import Product
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
     list_display = [
-        "name",
+        "product_name",
         "price",
-        "image",
+        "product_image",
         "stock",
     ]
-    search_fields = ["name"]
+    search_fields = ["product_name"]
